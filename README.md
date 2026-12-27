@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/gabriel-ventura.webp" alt="Gabriel Ventura" width="180">
+<img src="./assets/gabriel-ventura.jpg" alt="Gabriel Ventura" width="180">
 
 # Gabriel Ventura
 
@@ -8,9 +8,9 @@
 
 Design estratégico, criatividade e tecnologia para construir marcas memoráveis.
 
-[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-991B1B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venturartsdesign.com.br/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-DC2626?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/gabriel-ventura-b1a38719b/)
-[![GitHub](https://img.shields.io/badge/GITHUB-7F1D1D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vennturex)
+[![Portfólio](./assets/badges/portfolio.svg)](https://venturartsdesign.com.br/)
+[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/gabriel-ventura-b1a38719b/)
+[![GitHub](./assets/badges/github.svg)](https://github.com/vennturex)
 
 </div>
 
@@ -34,9 +34,6 @@ Também estou ampliando meus conhecimentos em desenvolvimento web, explorando a 
 
 <table>
   <tr>
-    <td width="230" align="center">
-      <img src="./assets/anhembi-morumbi.webp" width="220" alt="Universidade Anhembi Morumbi">
-    </td>
     <td>
       <strong>Universidade Anhembi Morumbi</strong><br>
       Graduação em andamento<br>
@@ -49,24 +46,24 @@ Também estou ampliando meus conhecimentos em desenvolvimento web, explorando a 
 
 ### Design e criatividade
 
-![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-B91C1C?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-B91C1C?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Branding](https://img.shields.io/badge/Branding-991B1B?style=for-the-badge)
-![Motion Design](https://img.shields.io/badge/Motion_Design-991B1B?style=for-the-badge)
+![Photoshop](./assets/badges/adobe-photoshop.svg)
+![Illustrator](./assets/badges/adobe-illustrator.svg)
+![Branding](./assets/badges/branding.svg)
+![Motion Design](./assets/badges/motion-design.svg)
 
 ### Marketing e comunicação
 
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-B91C1C?style=for-the-badge&logo=meta&logoColor=white)
-![Google Ads](https://img.shields.io/badge/Google_Ads-DC2626?style=for-the-badge&logo=googleads&logoColor=white)
-![Social Media](https://img.shields.io/badge/Social_Media-991B1B?style=for-the-badge)
-![Direção de Arte](https://img.shields.io/badge/Direção_de_Arte-991B1B?style=for-the-badge)
+![Meta Ads](./assets/badges/meta-ads.svg)
+![Google Ads](./assets/badges/google-ads.svg)
+![Social Media](./assets/badges/social-media.svg)
+![Direção de Arte](./assets/badges/direcao-de-arte.svg)
 
 ### Tecnologia e desenvolvimento
 
-![JavaScript](https://img.shields.io/badge/JavaScript-DC2626?style=for-the-badge&logo=javascript&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-7F1D1D?style=for-the-badge&logo=github&logoColor=white)
-![Web Design](https://img.shields.io/badge/Web_Design-991B1B?style=for-the-badge)
-![Front-end](https://img.shields.io/badge/Front--end-991B1B?style=for-the-badge)
+![JavaScript](./assets/badges/javascript.svg)
+![GitHub](./assets/badges/github.svg)
+![Web Design](./assets/badges/web-design.svg)
+![Front-end](./assets/badges/front-end.svg)
 
 > JavaScript e desenvolvimento front-end fazem parte da minha jornada de aprendizado em tecnologia.
 
@@ -110,8 +107,8 @@ Interessado em projetos que conectam **design, estratégia e tecnologia**? Conhe
 
 <div align="center">
 
-[![VenturArts Design](https://img.shields.io/badge/VenturArts_Design-991B1B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venturartsdesign.com.br/)
-[![LinkedIn](https://img.shields.io/badge/Conecte--se_comigo-DC2626?style=for-the-badge)](https://www.linkedin.com/in/gabriel-ventura-b1a38719b/)
+[![VenturArts Design](./assets/badges/venturarts-design.svg)](https://venturartsdesign.com.br/)
+[![LinkedIn](./assets/badges/conecte-se-comigo.svg)](https://www.linkedin.com/in/gabriel-ventura-b1a38719b/)
 
 ---
 

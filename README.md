@@ -34,6 +34,9 @@ Também estou ampliando meus conhecimentos em desenvolvimento web, explorando a 
 
 <table>
   <tr>
+    <td width="230" align="center">
+      <img src="./assets/anhembi-morumbi.webp" width="220" alt="Universidade Anhembi Morumbi">
+    </td>
     <td>
       <strong>Universidade Anhembi Morumbi</strong><br>
       Graduação em andamento<br>
